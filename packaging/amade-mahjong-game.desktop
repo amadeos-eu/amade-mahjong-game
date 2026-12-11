@@ -1,0 +1,24 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=amadeOS Mahjong
+Name[de]=amadeOS Mahjong
+Name[fr]=amadeOS Mahjong
+Name[es]=amadeOS Mahjong
+Name[it]=amadeOS Mahjong
+GenericName=Tile Game
+GenericName[de]=Legespiel
+GenericName[fr]=Jeu de tuiles
+GenericName[es]=Juego de fichas
+GenericName[it]=Gioco di tessere
+Comment=Mahjong solitaire: clear the stack of tiles in matching pairs
+Comment[de]=Mahjong-Solitär: den Stapel paarweise abräumen
+Comment[fr]=Mahjong solitaire : dégagez la pile de tuiles par paires
+Comment[es]=Mahjong solitario: despeje la pila de fichas por parejas
+Comment[it]=Mahjong solitario: sgombra la pila di tessere a coppie
+Icon=amade-mahjong-game
+Exec=/usr/bin/amade-mahjong-game
+Terminal=false
+Categories=Game;BoardGame;
+Keywords=mahjong;solitaire;tiles;pairs;patience;game;
+StartupNotify=true

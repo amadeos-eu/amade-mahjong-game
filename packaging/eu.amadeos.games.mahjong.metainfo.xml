@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- AppStream metadata of amade-mahjong-game, installed as /usr/share/metainfo/eu.amadeos.games.mahjong.metainfo.xml.
+     amadeOS Software shows it for the installed package; a repository's appstream-generator reads it too. -->
+<component type="desktop-application">
+  <id>eu.amadeos.games.mahjong</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>EUPL-1.2</project_license>
+
+  <name>amadeOS Mahjong</name>
+
+  <summary>Mahjong solitaire: clear the stack of tiles in matching pairs</summary>
+  <summary xml:lang="de">Mahjong-Solitär: den Stapel paarweise abräumen</summary>
+  <summary xml:lang="fr">Mahjong solitaire : dégagez la pile de tuiles par paires</summary>
+  <summary xml:lang="es">Mahjong solitario: despeje la pila de fichas por parejas</summary>
+  <summary xml:lang="it">Mahjong solitario: sgombra la pila di tessere a coppie</summary>
+
+  <description>
+    <p>The tile game of the amadeOS desktop. Take matching pairs of free tiles off a stack of 144 until the table is clear. A tile is free when no tile lies on it and its left or right side is open.</p>
+    <p xml:lang="de">Das Legespiel des amadeOS-Desktops. Nehmen Sie passende Paare freier Steine von einem Stapel aus 144 Steinen, bis der Tisch leer ist. Ein Stein ist frei, wenn kein Stein auf ihm liegt und seine linke oder rechte Seite offen ist.</p>
+    <p xml:lang="fr">Le jeu de tuiles du bureau amadeOS. Retirez des paires de tuiles libres identiques d'une pile de 144 jusqu'à ce que la table soit vide. Une tuile est libre quand aucune tuile n'est posée dessus et que son côté gauche ou droit est dégagé.</p>
+    <p xml:lang="es">El juego de fichas del escritorio amadeOS. Retire parejas de fichas libres iguales de una pila de 144 hasta que la mesa quede vacía. Una ficha está libre cuando no hay ninguna encima y su lado izquierdo o derecho está despejado.</p>
+    <p xml:lang="it">Il gioco di tessere del desktop amadeOS. Togli coppie di tessere libere uguali da una pila di 144 finché il tavolo è vuoto. Una tessera è libera quando non ha altre tessere sopra e il suo lato sinistro o destro è aperto.</p>
+    <ul>
+      <li>Six layouts, from a quick game to a fortress</li>
+      <li xml:lang="de">Sechs Layouts, vom kurzen Spiel bis zur Festung</li>
+      <li xml:lang="fr">Six dispositions, de la partie rapide à la forteresse</li>
+      <li xml:lang="es">Seis disposiciones, de la partida rápida a la fortaleza</li>
+      <li xml:lang="it">Sei disposizioni, dalla partita rapida alla fortezza</li>
+      <li>Every deal can be cleared; game numbers to play a deal again</li>
+      <li xml:lang="de">Jedes Spiel lässt sich abräumen; Spielnummern, um ein Spiel noch einmal zu spielen</li>
+      <li xml:lang="fr">Chaque partie peut être résolue ; des numéros pour rejouer une partie</li>
+      <li xml:lang="es">Todas las partidas se pueden resolver; números para repetir una partida</li>
+      <li xml:lang="it">Ogni partita si può risolvere; numeri per rigiocare una partita</li>
+      <li>Hints, shuffling, unlimited undo and redo</li>
+      <li xml:lang="de">Tipps, Mischen, unbegrenztes Rückgängig und Wiederholen</li>
+      <li xml:lang="fr">Indices, mélange, annuler et rétablir sans limite</li>
+      <li xml:lang="es">Pistas, barajar, deshacer y rehacer sin límite</li>
+      <li xml:lang="it">Suggerimenti, mescolamento, annulla e ripeti senza limiti</li>
+      <li>Ten best times for each layout</li>
+      <li xml:lang="de">Zehn Bestzeiten für jedes Layout</li>
+      <li xml:lang="fr">Dix meilleurs temps pour chaque disposition</li>
+      <li xml:lang="es">Diez mejores tiempos para cada disposición</li>
+      <li xml:lang="it">Dieci tempi migliori per ogni disposizione</li>
+      <li>Built on amade-game-engine; plays on other operating systems as well</li>
+      <li xml:lang="de">Gebaut auf amade-game-engine; läuft auch auf anderen Betriebssystemen</li>
+      <li xml:lang="fr">Construit sur amade-game-engine ; fonctionne aussi sur d'autres systèmes d'exploitation</li>
+      <li xml:lang="es">Hecho con amade-game-engine; funciona también en otros sistemas operativos</li>
+      <li xml:lang="it">Costruito su amade-game-engine; funziona anche su altri sistemi operativi</li>
+    </ul>
+  </description>
+
+  <launchable type="desktop-id">amade-mahjong-game.desktop</launchable>
+  <icon type="stock">amade-mahjong-game</icon>
+  <categories>
+    <category>Game</category>
+    <category>BoardGame</category>
+  </categories>
+
+  <url type="homepage">https://github.com/amadeos-eu/amade-mahjong-game</url>
+  <url type="bugtracker">https://github.com/amadeos-eu/amade-mahjong-game/issues</url>
+  <developer id="eu.amadeos">
+    <name>amadeOS Project</name>
+  </developer>
+
+  <screenshots>
+    <screenshot type="default">
+      <caption>A game on the Temple layout with a hint</caption>
+      <caption xml:lang="de">Ein Spiel auf dem Layout Tempel mit einem Tipp</caption>
+      <caption xml:lang="fr">Une partie sur la disposition Temple avec un indice</caption>
+      <caption xml:lang="es">Una partida en la disposición Templo con una pista</caption>
+      <caption xml:lang="it">Una partita sulla disposizione Tempio con un suggerimento</caption>
+      <image>https://raw.githubusercontent.com/amadeos-eu/amade-mahjong-game/main/docs/screenshots/amade-mahjong-game.png</image>
+    </screenshot>
+  </screenshots>
+
+  <provides>
+    <binary>amade-mahjong-game</binary>
+  </provides>
+  <content_rating type="oars-1.1"/>
+</component>
